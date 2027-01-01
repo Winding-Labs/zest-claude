@@ -36,8 +36,8 @@ the same privacy pipeline every Zest plugin uses.
 | `/zest:enable-statusline` | Enable plugin update notifications in status line |
 | `/zest:workspace` | View or switch workspace |
 | `/zest:privacy` | View or configure privacy redaction |
-| `/zest:ignore` | Stop tracking the current folder |
-| `/zest:unignore` | Resume tracking the current folder |
+| `/zest:ignore` | Stop tracking the current folder in every agent on this computer, and delete the sessions Zest has from it within about an hour, for good |
+| `/zest:unignore` | Track the current folder again in every agent on this computer; within the hour, its sessions are kept |
 
 ## Notes
 
